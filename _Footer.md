@@ -1,1 +1,1 @@
-[ether-technologies.com](https://ether-technologies.com) · Support: [support@ether-technologies.com](mailto:support@ether-technologies.com) · [Releases](https://github.com/jwjens/ether/releases) · © 2026 Ether Technologies, Inc.
+[ether-technologies.com](https://ether-technologies.com) · Support: [support@ether-cast.com](mailto:support@ether-cast.com) · [Releases](https://github.com/jwjens/ether/releases) · © 2026 Ether Technologies, Inc.

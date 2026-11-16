@@ -9,10 +9,10 @@
 
 ## Get in touch
 
-- **Email:** [support@ether-technologies.com](mailto:support@ether-technologies.com)
+- **Email:** [support@ether-cast.com](mailto:support@ether-cast.com)
 - **From inside Ether:** **Help → About Ether → Support** opens an email to us.
 - **Enterprise, white-label or something custom:**
-  [email us](mailto:support@ether-technologies.com?subject=Enterprise%20Ether).
+  [email us](mailto:support@ether-cast.com?subject=Enterprise%20Ether).
 
 **Priority support** is included with **Live 320** and **Network**. See
 **[[Plans & Pricing|Plans-and-Pricing]]**.
