@@ -46,4 +46,4 @@ Prices and what each plan includes: **[[Plans & Pricing|Plans-and-Pricing]]**.
 5. **[[Troubleshooting & FAQ|Troubleshooting-and-FAQ]]**: answers to common problems.
 6. **[[Support & Contact|Support-and-Contact]]**: how to reach us.
 
-This wiki covers **Ether 4.6.71**, the current release.
+This wiki covers **Ether 4.6.72**, the current release.
