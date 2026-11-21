@@ -26,6 +26,14 @@ Get the latest installer from the **Download** section of the
 
 1. Open the Ether **.dmg** file.
 2. Drag Ether into your **Applications** folder.
+3. Open **Applications** and double-click **Ether**. The Mac version isn't signed by Apple yet, so the first time,
+   macOS says it can't check Ether. Click **Done** (or **OK**), not **Move to Trash**.
+4. Open **System Settings → Privacy & Security**, scroll down to the line about **Ether**, and click **Open Anyway**.
+   Enter your Mac password if asked, then click **Open Anyway** again.
+5. Ether opens. From then on it opens normally.
+
+If macOS instead says Ether **is damaged and can't be opened**, open **Terminal** (Applications → Utilities), type
+`xattr -dr com.apple.quarantine /Applications/Ether.app`, press Return, and open Ether again.
 
 ## Next
 
