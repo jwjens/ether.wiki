@@ -4,7 +4,7 @@
 
 - **Look it up.** **Help → Documentation** in Ether opens the full manual, with every screen step by step. The
   **[[Troubleshooting & FAQ|Troubleshooting-and-FAQ]]** page covers the most common problems.
-- **Find your version.** Open **Help → About Ether**. The version is at the top (for example **v4.6.75**). Please
+- **Find your version.** Open **Help → About Ether**. The version is at the top (for example **v4.6.76**). Please
   include it when you write.
 
 ## Get in touch
