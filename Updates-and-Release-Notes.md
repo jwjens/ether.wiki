@@ -36,4 +36,4 @@ To see the notes for the version you are running, open **Help â†’ About Ether â†
 
 Every release, with its notes and installers, is on the
 **[Releases page](https://github.com/jwjens/ether/releases)**. The current release is
-**[4.6.77](https://github.com/jwjens/ether/releases/latest)**.
+**[4.6.78](https://github.com/jwjens/ether/releases/latest)**.
